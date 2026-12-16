@@ -2,32 +2,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pintu Kathat | Web Developer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pintu Kathat | Web Developer</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f9ff;
+  color: #243247;
+  line-height: 1.7;
+}
+
+header {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 10px #dce6f2;
+}
+
+header h2 {
+  color: #1769d2;
+}
+
+nav {
+  margin-top: 12px;
+}
+
+nav a {
+  color: #243247;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 14px;
+}
+
+.hero {
+  background: white;
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  color: #1769d2;
+}
+
+.hero h2 {
+  margin: 12px 0;
+}
+
+.hero p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #1769d2;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+}
+
+section {
+  padding: 45px 20px;
+  max-width: 850px;
+  margin: auto;
+}
+
+section h2 {
+  color: #1769d2;
+  margin-bottom: 18px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #dce6f2;
+  margin-bottom: 18px;
+}
+
+.skills span {
+  display: inline-block;
+  background: #e1efff;
+  color: #1769d2;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin: 5px;
+}
+
+footer {
+  background: #1769d2;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 30px;
+  }
+}
+</style>
 </head>
+
 <body>
 
-    <h1>Welcome to My Website</h1>
+<header>
+  <h2>Pintu Kathat</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-    <h2>I'm Pintu Kathat</h2>
+<div class="hero">
+  <h1>Hello, I'm Pintu Kathat</h1>
+  <h2>Web Developer</h2>
+  <p>Welcome to my personal portfolio website.</p>
+  <a href="#contact" class="btn">Contact Me</a>
+</div>
 
-    <h3>Web Developer</h3>
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>Hello! I am Pintu Kathat.
+    I am learning web development and
+    building my skills to create modern websites.</p>
+  </div>
+</section>
 
-    <p>
-        Hello! Welcome to my personal portfolio website.
-        I am learning web development.
-    </p>
-
-    <h2>My Work Experience</h2>
-
-    <p>AL FARIS EQUIPMENT RENTAL LLC</p>
+<section id="experience">
+  <h2>Work Experience</h2>
+  <div class="card">
+    <h3>AL FARIS EQUIPMENT RENTAL LLC</h3>
     <p>Dubai, UAE</p>
+  </div>
+</section>
 
-    <h2>Contact Me</h2>
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="card skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript - Learning</span>
+  </div>
+</section>
 
-    <p>Email: Your Email Address</p>
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="card">
+    <p>Email: YOUR_EMAIL_ADDRESS</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Pintu Kathat | My Portfolio</p>
+</footer>
 
 </body>
 </html>
-
